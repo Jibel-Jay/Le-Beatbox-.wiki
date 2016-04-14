@@ -1,0 +1,2 @@
+Welcome to the Le-Beatbox- wiki!
+this is a very smart way to do sound with ya body. so you need to breath and press the air out of your lungs. use your voice and lips to create a sound . do it in arhytmic way. become a two step sequencer. like u say : Bush zack bush bush zack- repeat it till yo feel the rhysem of these words. improve your pronounciation. this is it 
